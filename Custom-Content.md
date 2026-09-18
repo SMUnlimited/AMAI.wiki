@@ -53,6 +53,8 @@ Hero skill data is positional: keep heroes and their skill blocks in matching or
 
 `Languages.txt` registers each language and hotkey. Translation text lives under `Languages\<Language>`. Use the English files as the complete template and preserve identifiers, placeholders, and tab-separated columns.
 
+See [[Language and Translation]] for chat variables, conditions, alternate word forms, encodings, and the translation test checklist.
+
 `Commands.txt` defines Commander command words, parameters, menu labels/hotkeys, and success messages. Changing it affects all languages and should be tested both through chat and the Commander menu.
 
 ## Extending behavior

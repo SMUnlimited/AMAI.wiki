@@ -4,6 +4,8 @@
 - [[Installation]]
 - [[Commander]]
 - [[Strategy Manager]]
+- [[Tutorial]]
+- [[Language and Translation]]
 - [[Custom Content]]
 - [[Building from Source]]
 - [[Troubleshooting]]

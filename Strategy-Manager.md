@@ -12,6 +12,8 @@ perl .\AMAIStrategyManager.pl
 
 Choose `REFORGED`, `TFT`, or `ROC`, then choose a race. The **Strategies** and **Profiles** tabs operate on the chosen source set.
 
+For a complete first project, follow [[Tutorial]].
+
 ## Editing workflow
 
 1. Select a version and race.

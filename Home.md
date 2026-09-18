@@ -9,10 +9,12 @@ This wiki documents AMAI 3.7.0 from the current source tree. The old HTML manual
 - [[Installation]] — choose the correct scripts and install AMAI into one map, a directory of maps, or the game itself.
 - [[Commander]] — select a game mode and direct allied AMAI players.
 - [[Strategy Manager]] — edit strategies and personality profiles without editing tables by hand.
+- [[Tutorial]] — create, compile, install, and test a profile and strategy step by step.
+- [[Language and Translation]] — add a language and use advanced chat variables, conditions, and word forms.
 - [[Custom Content]] — teach AMAI about custom units, heroes, abilities, upgrades, and races.
 - [[Building from Source]] — compile normal and optimized AI scripts or build the Electron installer.
 - [[Troubleshooting]] — common map, permissions, compatibility, and performance problems.
-- [[Reference]] — source layout, data files, and strategy build functions.
+- [[Reference]] — detailed build API, blocking, harassment, conditions, controls, and source layout.
 - [[Credits]] — creators, contributors, translators, testers, and tools.
 
 ## Supported Warcraft III versions
