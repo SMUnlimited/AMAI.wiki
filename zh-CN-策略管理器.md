@@ -12,7 +12,7 @@ perl .\AMAIStrategyManager.pl
 
 选择 `REFORGED`、`TFT` 或 `ROC`，再选择一个种族。**策略**与**个性档案**两个标签页会针对所选的源集进行操作。
 
-完整的新手项目请依照 [[zh-CN/教程]]进行。
+完整的新手项目请依照 [[教程|zh-CN-教程]]进行。
 
 ## 编辑流程
 
@@ -46,7 +46,7 @@ call BuildUpgr(2, uUPG_RANGED, 34)
 call BuildItem(2, uHEALING_POTION, 40)
 ```
 
-`uRIFLEMAN` 这类名称是基于所选版本表格生成的标识符。可参考现有策略与 `StandardUnits.txt` 查找有效名称。函数签名详见 [[zh-CN/参考]]。
+`uRIFLEMAN` 这类名称是基于所选版本表格生成的标识符。可参考现有策略与 `StandardUnits.txt` 查找有效名称。函数签名详见 [[参考|zh-CN-参考]]。
 
 ## 个性档案
 
@@ -63,5 +63,6 @@ call BuildItem(2, uHEALING_POTION, 40)
 - 避免表格软件悄悄加上引号或改动标识符。
 - 在每个 JASS 风格函数的开头声明所有局部变量。
 - 注意函数定义顺序：函数必须在其调用之前被导入或定义。
+
 
 

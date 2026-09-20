@@ -93,3 +93,4 @@ defaults write com.blizzard.Warcraft\ III "Allow Local Files" -int 1
 perl .\UninstallDir.pl "C:\Users\<username>\Documents\Warcraft III\Maps\AMAI" 1
 ```
 
+

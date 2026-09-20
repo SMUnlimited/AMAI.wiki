@@ -35,3 +35,4 @@ Hrothgaar、WargH、ster、Tommi、xWOLF、Feannor、Jum-Jum，以及在 AMAI �
 魔兽争霸 III 的 AI 脚本与地图格式受暴雪自定义游戏可接受使用政策的约束。其他 AMAI 内容使用项目的[自定义许可协议](https://github.com/SMUnlimited/AMAI/blob/master/LICENSE)；在二次分发或将 AMAI 融入其他模组之前，请先行审阅。
 
 
+

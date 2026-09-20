@@ -191,9 +191,10 @@ Min(TownCountDone(uFOOTMAN) / 5, 1)
 
 ## 延伸阅读
 
-- [[zh-CN/教程]]
-- [[zh-CN/语言和翻译]]
-- [[zh-CN/自定义内容]]
+- [[教程|zh-CN-教程]]
+- [[语言和翻译|zh-CN-语言和翻译]]
+- [[自定义内容|zh-CN-自定义内容]]
 - [源码](https://github.com/SMUnlimited/AMAI)
+
 
 

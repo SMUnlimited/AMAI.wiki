@@ -50,7 +50,7 @@
 perl .\AMAIStrategyManager.pl
 ```
 
-其工作流程见 [[zh-CN/策略管理器]]。
+其工作流程见 [[策略管理器|zh-CN-策略管理器]]。
 
 ## 生成 Electron 安装器
 
@@ -78,5 +78,6 @@ npm run test:installer
 ```
 
 Electron 打包面向其运行所在的操作系统。项目有意停留在 Electron 22，以维持既有的操作系统兼容性。
+
 
 
