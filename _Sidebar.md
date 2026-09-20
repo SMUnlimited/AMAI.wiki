@@ -1,5 +1,7 @@
 **AMAI Manual**
 
+[简体中文](zh-CN/首页)
+
 - [[Home]]
 - [[Installation]]
 - [[Commander]]
