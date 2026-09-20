@@ -1,6 +1,6 @@
 **AMAI Manual**
 
-[简体中文](zh-CN/首页)
+[[简体中文|zh-CN]]
 
 - [[Home]]
 - [[Installation]]
